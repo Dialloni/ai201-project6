@@ -91,7 +91,7 @@ While changing the sort order I discovered `get_watchlist()` was broken on this 
 
 ## Final Commit History
 
-```
+```text
 $ git log --oneline origin/main..HEAD
 docs: add pr-response.md documenting review responses and design decisions
 fix: restore WatchlistEntry model with UUID film_id after main branch refactor
@@ -108,9 +108,7 @@ fix: update film retrieval method to use db.session.get in collection and watchl
 feat: add watchlist service and endpoints
 ```
 
-<!-- SCREENSHOT: replace this comment with your actual screenshot of `git log --oneline` from your terminal, e.g.:
 ![git log screenshot](git-log.png)
--->
 
 ---
 
